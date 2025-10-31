@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoyageVista</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">VoyageVista</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html" class="active">Packages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="packages-container">
+    <div class="filter-sidebar">
+      <h3>Filter Packages</h3>
+
+      <label>Destination</label>
+      <select id="filter-place">
+        <option value="all">All</option>
+        <option value="goa">Goa</option>
+        <option value="manali">Manali</option>
+        <option value="kerala">Kerala</option>
+        <option value="rajasthan">Rajasthan</option>
+        <option value="andaman">Andaman</option>
+      </select>
+
+      <label>Duration</label>
+      <select id="filter-days">
+        <option value="all">All</option>
+        <option value="5">5 Days</option>
+        <option value="6">6 Days</option>
+        <option value="7">7 Days</option>
+      </select>
+
+      <label>Budget</label>
+      <select id="filter-price">
+        <option value="all">All</option>
+        <option value="low">Below ₹16,000</option>
+        <option value="medium">₹16,000 - ₹18,000</option>
+        <option value="high">Above ₹18,000</option>
+      </select>
+    </div>
+
+    <div class="tour-grid">
+      <div class="card" data-place="goa" data-days="5" data-price="15999">
+        <img src="images/download.jpeg" alt="Goa" />
+        <h3>Goa Beach</h3>
+        <p>Relax at sun-kissed beaches for 5 days.</p>
+        <div class="price">₹15,999</div>
+        <a href="#" class="btn-card">Book Now</a>
+      </div>
+
+      <div class="card" data-place="manali" data-days="7" data-price="19499">
+        <img src="images/download 2.jpeg" alt="Manali" />
+        <h3>Manali Adventure</h3>
+        <p>Explore mountains and rivers for 7 days.</p>
+        <div class="price">₹19,499</div>
+        <a href="#" class="btn-card">Book Now</a>
+      </div>
+
+      <div class="card" data-place="kerala" data-days="6" data-price="17999">
+        <img src="images/download 3.jpeg" alt="Kerala" />
+        <h3>Kerala Backwaters</h3>
+        <p>Enjoy houseboats and greenery for 6 days.</p>
+        <div class="price">₹17,999</div>
+        <a href="#" class="btn-card">Book Now</a>
+      </div>
+
+      <div class="card" data-place="rajasthan" data-days="5" data-price="16999">
+        <img src="images/images 1.jpeg" alt="Rajasthan" />
+        <h3>Rajasthan Desert</h3>
+        <p>Desert safari and culture for 5 days.</p>
+        <div class="price">₹16,999</div>
+        <a href="#" class="btn-card">Book Now</a>
+      </div>
+
+      <div class="card" data-place="andaman" data-days="6" data-price="21499">
+        <img src="images/download 5.jpeg" alt="Andaman" />
+        <h3>Andaman Islands</h3>
+        <p>Beach paradise for 6 days.</p>
+        <div class="price">₹21,499</div>
+        <a href="#" class="btn-card">Book Now</a>
+      </div>
+    </div>
+  </section>
+ <footer>
+    <p>&copy; 2025 VoyageVista. All rights reserved.</p>
+    <div style="margin-top: 10px;">
+      <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p style="margin-top: 5px;">this is only educational purpose website.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
